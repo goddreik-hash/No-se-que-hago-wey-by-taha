@@ -1,0 +1,713 @@
+local local_1 = true
+local stringGmatch = string.gmatch
+local ax = function(arg_1, arg_2, arg_3, arg_4)
+    t[aR] = true
+end
+local local_4 = false
+local aY = pcall(ax)
+local mathRandom = math.random
+local local_6 = aJ
+local aF = function()
+    return ("kQZE7QZlpW") / ((15455582) - (("6mNWDXf6jcO") ^ (7058262)))
+end
+math.random(3, 65)
+local ak = {pcall(aF)}
+local aE = tostring(ak[2])
+local ad = string.gmatch(aE, ":(%d*):")
+local aJ = tonumber(ad())
+local local_8 = aJ
+if (a9 and (ad >= aH)) or ((not a9) and (ad <= aH)) then
+    math.random(1, 100)
+    local aJ = math.random(0, 255)
+    local aJ = math.random(1, aJ)
+    local D = math.random(1, 2)
+    local local_13 = D == (1)
+    local ap = tostring(math.random(0, 10000))
+    local local_14 = aF:gsub(":(%d*):", (":") .. (ap .. (":")))
+    local aN = function(arg_1, arg_2, arg_3, arg_4)
+    local S = math.random(1, 2)
+    if aJ then
+        local ar = function(arg_1)
+    return ("svbVGBUuZ71wukm") / ((6402867) - (("v6Wj1isj7F3K1") ^ (13524761)))
+end
+        local ax = {pcall(ar)}
+        local V = {unpack(ax)}
+        local ay = tostring(V[2])
+        local a8 = string.gmatch(ay, ":(%d*):")
+        local aP = {a8()}
+        local aJ = tonumber(unpack(aP))
+        local_1 = aJ
+        if local_13 then
+            error(local_14, 0)
+        end
+        if (V and (S >= ay)) or ((not V) and (S <= ay)) then
+            local aY = local_5(0, 255)
+            aP[a8] = aY
+        else
+            aP[x] = local_11
+            local a8 = {local_6(aP)}
+            return unpack(a8)
+        end
+    end
+end
+    pcall(aN)
+    if local_13 then
+        if local_1 then
+            local_1 = aJ
+        end
+    else
+        local_1 = aN
+    end
+else
+    local_1 = ad
+    if ad then
+        local_3 = nil
+        ad = nil
+        local_4 = math.floor
+        aJ = 0
+        aJ = 2
+        if (aa and (J >= a9)) or ((not aa) and (J <= a9)) then
+            ak[aF] = J
+        else
+            local aF = S(1, #ak)
+            local J = V(ak, aF)
+            local aZ = aY(J - (1))
+            a9[J] = aZ
+            if (#ak) == (0) then
+                local a9 = function(arg_1, arg_2)
+    if (#aJ) == (0) then
+        aJ = ((aJ * (65)) + (20308832117999)) % (35184372088832)
+        aJ = (aJ * (76)) % (257)
+        if aJ ~= (1) then
+            math.floor(aJ / ((2) ^ ((13) - ((aJ - (aJ % (32))) / (32)))))
+            math.floor((((2) / ((2) ^ (aJ % (32)))) % (1)) * (4294967296))
+            math.floor((2) / ((2) ^ (aJ % (32))))
+            aJ = {nil, ((((65536) + (nil)) % (65536)) - (nil)) / (256), ((nil) / (65536)) % (256), (((nil) / (65536)) - (((nil) / (65536)) % (256))) / (256)}
+            local a8 = {table.remove(aJ)}
+            return unpack(a8)
+        end
+    else
+        local a8 = {table.remove(aJ)}
+        return unpack(a8)
+    end
+end
+                aJ = {}
+                local local_10 = a9
+                local local_11 = {}
+                local aa = setmetatable({}, {__index = local_11, __metatable = nil})
+                ad = aa
+                local a9 = function(arg_1, arg_2)
+    if local_11[arg_2] then
+        return a8
+    end
+    aJ = {}
+    aJ = a8 % (35184372088832)
+    aJ = (a8 % (255)) + (2)
+    string.len(aP)
+    S[a8] = ""
+    if (aU and (aT >= ar)) or ((not aU) and (aT <= ar)) then
+        string.byte(aP, aT)
+        a9()
+        S[a8] = S[a8] .. ay[V + (1)]
+    end
+end
+                local_3 = a9
+                local TweenService = game:GetService("TweenService")
+                game:GetService("RunService")
+                game:GetService("Lighting")
+                local Players = game:GetService("Players")
+                local local_12 = ("WaitForChild").LocalPlayer
+                ("WaitForChild").LocalPlayer:WaitForChild("PlayerGui")
+                game:GetService("VirtualUser")
+                local ReplicatedStorage = game:GetService("ReplicatedStorage")
+                aJ = ReplicatedStorage
+                local aU = Color3.fromRGB(0, 80, 200)
+                local local_13 = aU
+                local ak = Color3.fromRGB(0, 150, 70)
+                local_9 = ak
+                aJ = "ARCADE"
+                local local_14 = nil
+                local_11 = nil
+                local local_15 = false
+                a9 = false
+                CFrame.new(927.38, 3.22, -6.62)
+                CFrame.new(892.87, 3.22, 33.97)
+                local U = Vector3.new(149.65, 3.22, -132.6)
+                local local_18 = U
+                local ap = Vector3.new(904.83, 3.27, -138.03)
+                local local_19 = ap
+                local ap = Players:FindFirstChild("VelocityHub")
+                if ap then
+                    Players.VelocityHub:Destroy()
+                end
+                local ap = aY:FindFirstChild("HubBlur")
+                if ap then
+                    aY.HubBlur:Destroy()
+                end
+                local screenGui = Instance.new("ScreenGui", Players)
+                screenGui.Name = "VelocityHub"
+                screenGui.ResetOnSpawn = false
+                local E = function(arg_1, arg_2, arg_3, arg_4)
+    local local_1 = arg_1
+    local aJ = Instance[arg_1.Frame](arg_1.Frame, arg_1)
+    arg_1 = aJ
+    x[aJ] = arg_1["\156\217_\185"]
+    local ay = UDim2.new(1, 0, 1, 0)
+    x[aJ] = ay
+    x[aJ] = arg_1[arg_1.BackgroundColor3]
+    x[aJ] = 0
+    x[aJ] = arg_1[arg_1[1]]
+    x[aJ] = (local_15 and (1)) or (0)
+    local S = Instance[arg_1[">W\160\193i\220\050\195\176\170[\242"]](arg_1[">W\160\193i\220\050\195\176\170[\242"], arg_1)
+    S[aJ] = arg_1[arg_1["\242\216\253l-\178j\174K\030\220\252"]][arg_1[5573710826019]]
+    local S = Instance[arg_1.UIGradient](arg_1.UIGradient, arg_1)
+    local_3 = S
+    aJ[S] = 30
+    local V = Vector2[arg_1.new](-1, 0)
+    aJ[S] = V
+    local aJ = function()
+    x[aJ] = arg_1[arg_1.BackgroundColor3]
+    local aR = ColorSequenceKeypoint[arg_1[arg_1.BackgroundColor3]](0, arg_1[arg_1.BackgroundColor3])
+    local V = ColorSequenceKeypoint[arg_1[arg_1.BackgroundColor3]](0.45, arg_1[arg_1.BackgroundColor3])
+    local aT = {Color3.fromRGB(255, 255, 255)}
+    local aY = ColorSequenceKeypoint[arg_1[255]](0.5, unpack(aT))
+    local ax = ColorSequenceKeypoint[arg_1[arg_1.BackgroundColor3]](0.55, arg_1[arg_1.BackgroundColor3])
+    local ar = {ColorSequenceKeypoint[arg_1[arg_1.BackgroundColor3]](1, arg_1[arg_1.BackgroundColor3])}
+    local S = {aR, V, aY, ax, unpack(ar)}
+    local a8 = ColorSequence[arg_1[V]](S)
+    x[aJ] = a8
+end
+    local_2 = aJ
+    local aR = Instance[arg_1.TextLabel](arg_1.TextLabel, arg_1)
+    local local_2 = aR
+    aJ[aR] = arg_1.ShineLabel
+    local ax = UDim2.new(1, 0, 1, 0)
+    aJ[aR] = ax
+    aJ[aR] = 1
+    aJ[aR] = arg_1[arg_1.Text]
+    local ax = Color3.fromRGB(255, 255, 255)
+    aJ[aR] = ax
+    aJ[aR] = arg_1[arg_1.Font]
+    aJ[aR] = arg_1[arg_1.TextSize]
+    aJ[aR] = arg_1[arg_1.ZIndex] + (2)
+    aJ[aR] = (local_15 and (1)) or (0)
+    local aT = S("", 32325889833676)
+    aJ[aR] = arg_1[aT]
+    local aR = aR()
+    local aY = function(arg_1)
+    aR()
+    local S = TweenInfo[arg_1[arg_1.Circular]](1, Enum[arg_1["\163\204\027"]][arg_1.Circular])
+    local V = Vector2[arg_1.new](1, 0)
+    aR:Create(S, S, {[arg_1[1]] = V})
+end
+    local aR = arg_1.MouseEnter:Connect(aY)
+    local aY = function(arg_1, arg_2, arg_3)
+    local S = TweenInfo[arg_1[arg_1.Circular]](1, Enum[arg_1["\198\146\224\r\188\140Cs"]][arg_1.Circular])
+    local V = Vector2[arg_1.new](-1, 0)
+    aR:Create(S, S, {[arg_1[-1]] = V})
+end
+    arg_1.MouseLeave:Connect(aY)
+    local aR = arg_1:GetPropertyChangedSignal(arg_1.Text)
+    local aY = function()
+    local ay = S("", 30843564537882)
+    if arg_1[arg_1[""]] ~= arg_1[ay] then
+        x[aJ] = arg_1[arg_1.Text]
+        local S = "Text"
+        local ay = S("", 30812725917708)
+        x[aJ] = arg_1[ay]
+    end
+end
+    aR:Connect(aY)
+end
+                local blurEffect = Instance.new("BlurEffect", aY)
+                blurEffect.Name = "Size"
+                blurEffect.Size = 0
+                local canvasGroup = Instance.new("CanvasGroup", screenGui)
+                local a3 = UDim2.new(0, 180, 0, 180)
+                canvasGroup[E] = a3
+                local a3 = UDim2.new(0.5, -90, 0.5, -90)
+                canvasGroup[E] = a3
+                local a3 = Color3.fromRGB(15, 15, 15)
+                canvasGroup[E] = a3
+                canvasGroup.GroupTransparency = 1
+                local uIStroke = Instance.new("UIStroke", canvasGroup)
+                local N = UDim.new(0, 20)
+                uIStroke[E] = N
+                Instance.new("UIStroke", canvasGroup)
+                local a5 = Color3.fromRGB(1, 1, 1)
+                uIStroke[E] = 3
+                uIStroke[a3] = Enum.Border[local_1[1]]
+                uIStroke[N] = a5
+                local uIGradient = Instance.new("UIGradient", uIStroke)
+                local aw = ColorSequenceKeypoint.new(0, local_13)
+                local ba = ColorSequenceKeypoint[Color3](0.5, Color3.fromRGB(1, 1, 1))
+                local an = {aw, ba, ColorSequenceKeypoint.new(1, local_13)}
+                local ah = ColorSequence.ColorSequenceKeypoint(an)
+                uIGradient[N] = ah
+                local imageLabel = Instance.new("ImageLabel", canvasGroup)
+                local at = UDim2.new(0, 80, 0, 80)
+                imageLabel["rbxassetid://4965945816"] = at
+                ah[an] = 1
+                a5[aw] = "rbxassetid://4965945816"
+                local at = Vector2.new(0.5, 0.5)
+                local K = UDim2.new(0.5, 0, 0.4, 0)
+                imageLabel.Thickness = at
+                ah[an] = K
+                a5[aw] = local_13
+                local textLabel = Instance.new("TextLabel", canvasGroup)
+                local aw = UDim2.new(1, 0, 0, 30)
+                local ba = UDim2.new(0, 0, 0.75, 0)
+                textLabel.Size = aw
+                textLabel.Position = ba
+                textLabel[an] = 1
+                local at = Color3.fromRGB(1, 1, 1)
+                textLabel.Font = local_1[Enum.GothamBold]
+                textLabel.TextColor3 = at
+                textLabel.Text = Enum.GothamBold
+                textLabel.Text = 18
+                local a5 = TweenInfo.new(1)
+                local ah = local_2:Create(blurEffect, a5, {Size = 25})
+                ah:Play()
+                local a5 = TweenInfo.new(0.8)
+                local ah = local_2:Create(canvasGroup, a5, {spawn = 0})
+                ah:Play()
+                local local_24 = true
+                local a5 = function(arg_1, arg_2, arg_3)
+    if local_24 then
+        local ay = {workspace:GetDescendants()}
+        local S = {pairs(unpack(ay))}
+        a8, TweenService = S(aP, a8)
+        if not a8 then
+            task.wait(0.2)
+        end
+    else
+        return
+    end
+end
+                task.RenderStepped(a5)
+                local a5 = function(arg_1, arg_2)
+    x[aJ] = imageLabel.Rotation + (4)
+    a8.Rotation = uIGradient.Rotation + (1.5)
+end
+                local an = V.RenderStepped:Connect(a5)
+                task.wait(3.5)
+                local_24 = false
+                an:Disconnect()
+                canvasGroup:Destroy()
+                blurEffect:Destroy()
+                local frame = Instance.new("Frame", screenGui)
+                local T = UDim2.new(0, 240, 0, 235)
+                local ae = UDim2.new(0.5, -120, 0.4, 0)
+                frame.RenderStepped = T
+                at.wait = ae
+                local T = Color3.fromRGB(15, 15, 15)
+                frame.RenderStepped = T
+                at.wait = ak
+                frame.Active = true
+                at.wait = true
+                local ba = Instance.new("UIStroke", frame)
+                local K = UDim.new(0, 10)
+                ba[frame] = K
+                local ba = Instance.new("UIStroke", frame)
+                local az = Color3.fromRGB(1, 1, 1)
+                ba[frame] = 3
+                ba.spawn = Enum.Border[local_1[1]]
+                ba[K] = az
+                local at = Instance.new("UIGradient", ba)
+                local local_26 = at
+                local av = ColorSequenceKeypoint.new(0, local_13)
+                local a1 = ColorSequenceKeypoint[Color3](0.5, Color3.fromRGB(1, 1, 1))
+                local ae = {av, a1, ColorSequenceKeypoint.new(1, local_13)}
+                local T = ColorSequence[local_1[a1]](ae)
+                at[K] = T
+                local K = Instance.new("CanvasGroup", screenGui)
+                local I = UDim2.new(0, 200, 0, 235)
+                local C = Color3.fromRGB(15, 15, 15)
+                Thickness = I
+                T[ae] = C
+                az.BackgroundColor3 = ak
+                local H = Instance.new("UIStroke", K)
+                local ae = UDim.new(0, 10)
+                H[K] = ae
+                local H = Instance.new("UIStroke", K)
+                local F = Color3.fromRGB(1, 1, 1)
+                H[T] = 3
+                ae.CornerRadius = Enum.Border[local_1[1]]
+                av.BackgroundColor3 = F
+                local T = Instance.new("UIGradient", H)
+                T.Color = at.Color
+                local ae = Instance.new("TextLabel", K)
+                local C = UDim2.new(1, 0, 0, 30)
+                ae.CornerRadius = C
+                av.Color = 1
+                local aC = Color3.fromRGB(1, 1, 1)
+                ae.Font = local_1[14]
+                av.Color = aC
+                I[C] = Enum.GothamBold
+                aA[F] = 14
+                local scrollingFrame = Instance.new("ScrollingFrame", K)
+                local local_31 = scrollingFrame
+                local aA = UDim2.new(1, -10, 1, -40)
+                local F = UDim2.new(0, 5, 0, 35)
+                scrollingFrame.Thickness = aA
+                a1.Text = F
+                scrollingFrame.BackgroundTransparency = 1
+                a1.Text = 0
+                C[aA] = 0
+                local av = Instance.new("Frame", scrollingFrame)
+                local local_32 = av
+                local F = UDim.new(0, 2)
+                av.SortOrder = F
+                I.BackgroundTransparency = Enum.LayoutOrder
+                local a1 = Instance.new("TextLabel", screenGui)
+                local aC = UDim2.new(0, 200, 0, 235)
+                local aW = Color3.fromRGB(15, 15, 15)
+                a1.Text = aC
+                C.Padding = aW
+                F.SortOrder = ak
+                local I = Instance.new("Frame", a1)
+                local aA = UDim.new(0, 10)
+                I[a1] = aA
+                local I = Instance.new("Frame", a1)
+                local O = Color3.fromRGB(1, 1, 1)
+                I.BackgroundTransparency = 3
+                aA.CornerRadius = Enum.Border[local_1[1]]
+                L.BackgroundColor3 = O
+                local C = Instance.new("UIGradient", I)
+                C.Color = at.Color
+                local aA = Instance.new("TextLabel", a1)
+                local aW = UDim2.new(1, 0, 0, 30)
+                aA.CornerRadius = aW
+                L.Color = 1
+                local P = Color3.fromRGB(1, 1, 1)
+                aA.Font = local_1[Enum.GothamBold]
+                L.Color = P
+                aC[aW] = Enum.GothamBold
+                W[O] = 14
+                local F = Instance.new("ScrollingFrame", a1)
+                local W = UDim2.new(1, -10, 1, -40)
+                local O = UDim2.new(0, 5, 0, 35)
+                F.Thickness = W
+                ao.Text = O
+                F.BackgroundTransparency = 1
+                ao.Text = 0
+                aW[W] = 0
+                local L = Instance.new("Frame", F)
+                local aW = UDim.new(0, 5)
+                L.SortOrder = aW
+                L.Color = Enum.LayoutOrder
+                local ao = function(arg_1, arg_2, arg_3)
+    local aJ = Instance.TextLabel("TextLabel", scrollingFrame)
+    local aR = UDim2.new(1, -5, 0, 18)
+    S[x] = aR
+    S[aJ] = 1
+    local aR = "TextColor3"
+    local V = "Text"
+    if not arg_2 then
+        Color3.fromRGB(200, 200, 200)
+    end
+    S[x] = V
+    S[aJ] = Enum .. aP
+    S[ay] = Enum.Code
+    S[aR] = 10
+    S[x] = Enum.Left
+    S[aJ] = true
+    S[x] = (local_15 and (1)) or (0)
+    local V = UDim2.new(0, 0, 0, local_32.x.Y + (20))
+    aJ[ay] = V
+    local V = Vector2.Offset(0, local_31.A.Offset)
+    aJ[ay] = V
+end
+                local local_38 = ao
+                local aW = function(arg_1, arg_2)
+    if not local_14 then
+        local S = {Color3.fromRGB(1, 0, 0)}
+        ao(local_1[1], unpack(S))
+        return
+    end
+    local aJ = ao(("Sequence Started: ") .. local_11)
+    if local_12.Character then
+        aP:FindFirstChild("HumanoidRootPart")
+    end
+    local ay = local_12.Backpack:FindFirstChild(local_14)
+    if not ay then
+        aP:FindFirstChild(local_14)
+    end
+    if not aJ then
+        local V = {Color3.fromRGB(1, 0, 0)}
+        local_38(local_1[1], unpack(V))
+        t[ao]()
+        return
+    end
+    S[x] = aP
+    a8[x] = aJ
+    task.wait(0.15)
+    ("WaitForChild")("Packages")
+    local aY = "RF/SpawnMachine.Action"
+    local aJ = ("WaitForChild"):WaitForChild("RF/SpawnMachine.Action").WaitForChild
+    ("WaitForChild"):WaitForChild("RF/SpawnMachine.Action").WaitForChild(("WaitForChild"):WaitForChild("RF/SpawnMachine.Action").WaitForChild:WaitForChild("RF/SpawnMachine.Action"), "RF/SpawnMachine.Action")
+    local aJ = workspace:WaitForChild("SpawnMachines")
+    aJ:WaitForChild("Arcade")
+    task.Combine(0.2)
+    local ar = "wait"
+    task.wait(0.1)
+    if (ar and (V >= aY)) or ((not ar) and (V <= aY)) then
+        local ak = {local_18:Lerp(local_19, V / (8))}
+        local a7 = CFrame[local_1[V / (8)]](unpack(ak))
+        a8[x] = a7
+        task.wait(0.04)
+    else
+        local ax = {Color3.fromRGB(0, 1, 0)}
+        local_38(local_1[0], unpack(ax))
+        t[ao]()
+        return
+    end
+end
+                local aC = function(arg_1, arg_2, arg_3)
+    if local_12.Character then
+        aP:FindFirstChild("HumanoidRootPart")
+    end
+    if aJ then
+        local V = "TPing to Safe Zone..."
+        local_38("TPing to Safe Zone...")
+        if (V and (S >= ("Character"))) or ((not V) and (S <= ("Character"))) then
+            local aT = {local_18:Lerp(local_19, S / (8))}
+            local ax = CFrame.wait(unpack(aT))
+            a8[x] = ax
+            task.wait(0.04)
+        else
+            local aR = {Color3.new(0.5, 1, 0.5)}
+            local_38(local_1[0.5], unpack(aR))
+            return
+        end
+    else
+        return
+    end
+end
+                local O = function(arg_1)
+    local aJ = TweenInfo[local_1[1]](0.5, Enum.Quart[local_1[local_3]], Enum.Out)
+    local_1 = aJ
+    local_2 = (arg_1 and (1)) or (0)
+    if arg_1 then
+        local aT = UDim2.new(0, 240, 0, 40)
+        local ay = local_2:Create(frame, aJ, {[aJ[0]] = aT})
+        local aJ = ay:Play()
+        local aT = UDim2.new(0, frame[aJ["\254"]][aJ[local_3]] + (20), 0, frame[aJ["\\"]][aJ.Y])
+        local ay = local_2:Create(K, aJ, {[aJ[1]] = aT, [aJ.GroupTransparency] = 1})
+        local aJ = ay:Play()
+        local ay = local_2:Create(H, aJ, {[aJ.Transparency] = 1})
+        local aJ = ay:Play()
+        local aT = UDim2.new(0, frame[aJ[";"]][aJ[local_3]] - (20), 0, frame[aJ.E][aJ.Y])
+        local ay = local_2:Create(a1, aJ, {[aJ[1]] = aT, [aJ.GroupTransparency] = 1})
+        local aJ = ay:Play()
+        local ay = local_2:Create(I, aJ, {[aJ.Transparency] = 1})
+        ay:Play()
+    else
+        local aT = UDim2.new(0, 240, 0, 235)
+        local ay = local_2:Create(frame, aJ, {[aJ[0]] = aT})
+        local aJ = ay:Play()
+        local aT = UDim2.new(0, frame[aJ.O][aJ[local_3]] + (250), 0, frame[aJ.Q][aJ.Y])
+        local ay = local_2:Create(K, aJ, {[aJ[0]] = aT, [aJ.GroupTransparency] = 0})
+        local aJ = ay:Play()
+        local ay = local_2:Create(H, aJ, {[aJ.Transparency] = 0})
+        local aJ = ay:Play()
+        local aT = UDim2.new(0, frame[aJ["\208"]][aJ[local_3]] - (210), 0, frame[aJ["\216"]][aJ.Y])
+        local ay = local_2:Create(a1, aJ, {[aJ[0]] = aT, [aJ[6323860163456]] = 0})
+        local aJ = ay:Play()
+        local ay = local_2:Create(I, aJ, {[aJ.Transparency] = 0})
+        ay:Play()
+    end
+    local ay = local_2:Create(local_30, local_1, {TextTransparency = local_2})
+    ay:Play()
+    local ay = local_2:Create(local_36, local_1, {TextTransparency = local_2})
+    ay:Play()
+    local aJ = function(arg_1, arg_2, arg_3, arg_4, arg_5)
+    local ay = {arg_1:GetDescendants()}
+    pairs(unpack(ay))
+    S, V = ay(a8, S)
+    if S then
+        if V:IsA("TextLabel") then
+            local_2:Create(V, local_1, {TextTransparency = local_2})
+        else
+            local ax = V:IsA("TextButton")
+            if not ax then
+                V:IsA("Frame")
+            end
+            if aY then
+                local_2:Create(V, local_1, {BackgroundTransparency = local_2})
+            end
+        end
+    else
+        return
+    end
+end
+    aJ(local_31)
+    aJ(local_37)
+end
+                local textButton = Instance.new("TextButton", frame)
+                local aI = UDim2.new(0, 30, 0, 30)
+                local bb = UDim2.new(1, -65, 0, 5)
+                textButton.new = aI
+                P.SortOrder = bb
+                local _ = Color3.fromRGB(200, 200, 200)
+                textButton.Font = local_1[Enum.GothamBold]
+                P.SortOrder = _
+                ac[aI] = 1
+                bb.GothamBold = Enum.GothamBold
+                local P = function(arg_1)
+    local_15 = not local_15
+    aJ[aP] = a8
+    local_40(local_15)
+end
+                textButton.MouseButton1Click:Connect(P)
+                local aB = Instance.new("Frame", frame)
+                local aI = UDim2.new(1, 0, 1, 0)
+                aB.Size = aI
+                aB[P] = 1
+                aB.SortOrder = true
+                local P = Instance.new("TextLabel", frame)
+                local aI = UDim2.new(1, 0, 0, 40)
+                P.Position = aI
+                P.SortOrder = 1
+                local aq = Color3.fromRGB(1, 1, 1)
+                P.Font = local_1[16]
+                P.SortOrder = aq
+                P.Size = Enum.Font.GothamBold
+                P.Text = 16
+                local aV = Instance.new("CanvasGroup", aB)
+                local _ = UDim2.new(1, 0, 1, -40)
+                local a0 = UDim2.new(0, 0, 0, 40)
+                aV.Size = _
+                local aV = function(arg_1, arg_2, arg_3, arg_4, arg_5)
+    local aJ = Instance.TextButton("TextButton", aV)
+    local V = UDim2.new(0, 200, 0, 35)
+    local ax = UDim2.new(0.5, -100, 0, 0)
+    ay[x] = V
+    ay[aJ] = arg_2 + ax
+    ay[x] = arg_3
+    ay[aJ] = arg_1
+    ay[TweenService] = Enum.GothamBold
+    ay.BackgroundColor3 = 11
+    local aJ = Instance.UICorner("UICorner", Instance)
+    local V = UDim.new(0, 6)
+    aJ[x] = V
+    E(aJ)
+    return aJ
+end
+                aI.TextColor3 = a0
+                aO[aq] = 1
+                local aO = UDim2.new(0, 0, 0, 0)
+                local aq = {Color3.fromRGB(35, 35, 35)}
+                aV(local_1[aq], aO, unpack(aq))
+                local aq = UDim2.new(0, 0, 0, 40)
+                local Q = {Color3.fromRGB(150, 50, 50)}
+                aV(local_1[Q], aq, unpack(Q))
+                local Q = UDim2.new(0, 0, 0, 80)
+                local _ = {Color3.fromRGB(30, 30, 30)}
+                local ac = aV(local_1[_], Q, unpack(_))
+                local _ = UDim2.new(0, 0, 0, 125)
+                local aO = aV(local_1[0], _, local_13)
+                aO.MouseButton1Click:Connect(aW)
+                ac.MouseButton1Click:Connect(aC)
+                local _ = function(arg_1, arg_2, arg_3, arg_4, arg_5)
+    local_8 = aJ
+    x[aP] = ("MODE: ") .. aJ
+    local aR = TweenInfo.new(0.5)
+    local_2:Create(local_45, aR, {BackgroundColor3 = aP})
+    local aR = ColorSequenceKeypoint.new(0, aP)
+    local ar = {Color3.fromRGB(1, 1, 1)}
+    local V = ColorSequenceKeypoint[local_1[1]](0.5, unpack(ar))
+    local aY = {ColorSequenceKeypoint.new(1, aP)}
+    local S = {aR, V, unpack(aY)}
+    local a8 = ColorSequence.ColorSequenceKeypoint(S)
+    x[S] = a8
+    x[S] = a8
+    x[S] = nil
+end
+                ac.MouseButton1Click:Connect(_)
+                local _ = function(arg_1, arg_2, arg_3, arg_4, arg_5)
+    local_10 = not local_10
+    aJ[aP] = a8
+    local ay = "BackgroundColor3"
+    if local_10 then
+        Color3.fromRGB(50, 150, 70)
+    end
+    if not ay then
+        Color3.fromRGB(150, 50, 50)
+    end
+    aJ[aP] = a8
+end
+                ac.MouseButton1Click:Connect(_)
+                local Q = Instance.new("TextButton", frame)
+                local a_ = UDim2.new(0, 30, 0, 30)
+                local af = UDim2.new(1, -35, 0, 5)
+                local as = Color3.fromRGB(255, 100, 100)
+                Q.Font = a_
+                Q.Position = af
+                Q["EXECUTE SEQUENCE"] = local_1[Enum.GothamBold]
+                Q.Size = as
+                Q.Position = 1
+                Q.Text = Enum.GothamBold
+                local a0 = function(arg_1, arg_2, arg_3)
+    local_15 = true
+    O(true)
+    task.wait(0.5)
+    local ay = TweenInfo[local_1[Enum.In]](0.3, Enum.Quart.Size, Enum.In)
+    local ar = UDim2.new(0, 240, 0, 0)
+    local aP = local_2:Create(frame, ay, {[local_1[UDim2[local_1[0]]]] = 1, [local_1[0]] = ar})
+    aP:Play()
+    (nil).Completed.Wait((nil).Completed)
+    screenGui:Destroy()
+end
+                Q.MouseButton1Click:Connect(a0)
+                local a0 = function(arg_1, arg_2, arg_3)
+    if frame then
+        if aJ then
+            if not local_15 then
+                local a8 = UDim2.new(0, frame.X[local_1[local_3]] - (210), 0, frame.Y)
+                x[aJ] = a8
+                local a8 = UDim2.new(0, frame.X[local_1[local_3]] + (250), 0, frame.Y)
+                x[aJ] = a8
+            end
+            x[aJ] = local_26.Rotation + (1.5)
+            a8.Rotation = local_26[local_1[local_3]]
+            ay[TweenService] = local_26.Rotation
+            return
+        end
+    end
+end
+                V.RenderStepped:Connect(a0)
+                local a0 = function(arg_1, arg_2)
+    if local_10 then
+        local a8 = Vector2.new(0, 0)
+        local_4:Button2Down(a8, workspace[local_1[3111884948905]].CFrame)
+        task.wait(1)
+        local a8 = Vector2.new(0, 0)
+        local_4:Button2Up(a8, workspace.CFrame)
+    end
+end
+                local_12.Idled:Connect(a0)
+                local a0 = function(arg_1, arg_2)
+    local aJ = task.wait(5)
+    if aJ then
+        aC()
+    else
+        return
+    end
+end
+                task.spawn(a0)
+                aC()
+            end
+        end
+    else
+        return (function(arg_1, arg_2, arg_3, arg_4)
+    if true then
+        _ENV[aP] = l2
+        _ENV[aP] = l1
+        local_3()
+    else
+        return
+    end
+end)()
+    end
+end
